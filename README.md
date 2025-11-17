@@ -1,2 +1,2 @@
-# Bharatbazarr
+# Bharatbazaar
 Website
